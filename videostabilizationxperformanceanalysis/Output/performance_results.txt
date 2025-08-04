@@ -1,0 +1,7 @@
+--- Performance Analysis ---
+Average SNR: 7.63 dB
+Average PSNR: 13.06 dB
+Temporal Variance (Original): 14.85
+Temporal Variance (Stabilized): 3.90
+ITF Improvement: 10.95
+----------------------------
